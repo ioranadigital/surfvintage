@@ -1,0 +1,369 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Themewant Product Gallery\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-30 11:23+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.2; wp-6.9.4; php-8.2.30\n"
+"X-Domain: themewant-product-gallery"
+
+#: includes/helper-function.php:418
+#: themewant-product-gallery/includes/helper-function.php:418
+msgid "360 product view"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:473
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:473
+msgid "360° View"
+msgstr ""
+
+#: includes/helper-function.php:219
+#: themewant-product-gallery/includes/helper-function.php:219
+msgid "Add 360 view gallery images"
+msgstr ""
+
+#: admin/class-woocommerce-hooks.php:211
+#: themewant-product-gallery/admin/class-woocommerce-hooks.php:211
+msgid "Add Gallery"
+msgstr ""
+
+#: includes/helper-function.php:214
+#: themewant-product-gallery/includes/helper-function.php:214
+msgid "Add Images Gallery"
+msgstr ""
+
+#: admin/class-woocommerce-hooks.php:207
+#: themewant-product-gallery/admin/class-woocommerce-hooks.php:207
+msgid "Add More"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:96
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:96
+msgid "Add New Layout"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:94
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:94
+msgctxt "add new on admin bar"
+msgid "Layout"
+msgstr ""
+
+#: includes/helper-function.php:215
+#: themewant-product-gallery/includes/helper-function.php:215
+msgid "Add to gallery"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:93
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:93
+msgctxt "admin menu"
+msgid "Layouts"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:100
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:100
+msgid "All Layouts"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:210
+#: admin/settings/posttype/easy-post-type.php:306
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:210
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:306
+msgid "Assign Products"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:149
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:149
+msgid "Assigned Products"
+msgstr ""
+
+#: public/includes/sliders/preview-slider.php:126
+#: public/includes/sliders/thumb-slider.php:54
+#: themewant-product-gallery/public/includes/sliders/preview-slider.php:126
+#: themewant-product-gallery/public/includes/sliders/thumb-slider.php:54
+msgid "Click here to play video."
+msgstr ""
+
+#: admin/settings/fields/border.php:40
+#: themewant-product-gallery/admin/settings/fields/border.php:40
+msgid "Color"
+msgstr ""
+
+#: includes/helper-function.php:810
+#: themewant-product-gallery/includes/helper-function.php:810
+msgid "Custom Size"
+msgstr ""
+
+#: includes/helper-function.php:184 includes/helper-function.php:217
+#: themewant-product-gallery/includes/helper-function.php:184
+#: themewant-product-gallery/includes/helper-function.php:217
+msgid "Delete"
+msgstr ""
+
+#: includes/helper-function.php:183 includes/helper-function.php:216
+#: themewant-product-gallery/includes/helper-function.php:183
+#: themewant-product-gallery/includes/helper-function.php:216
+msgid "Delete image"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:95
+#: admin/class-woo-product-gallery-admin.php:96
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:95
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:96
+msgid "Easy Product Gallery"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:262
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:262
+msgid "Easy Product Gallery Settings"
+msgstr ""
+
+#: admin/class-woocommerce-hooks.php:220
+#: themewant-product-gallery/admin/class-woocommerce-hooks.php:220
+msgid "Edit Gallery"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:98
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:98
+msgid "Edit Layout"
+msgstr ""
+
+#: includes/helper-function.php:778 includes/helper-function.php:823
+#: themewant-product-gallery/includes/helper-function.php:778
+#: themewant-product-gallery/includes/helper-function.php:823
+msgid "Full Size (Original Image)"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:106
+#: admin/class-woo-product-gallery-admin.php:107
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:106
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:107
+msgid "Gallery Layouts"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:127
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:127
+#: admin/settings/posttype/easy-post-type.php:129
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:129
+msgid "Gallery Settings"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:464
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:464
+msgid "General"
+msgstr ""
+
+#: admin/settings/fields/dimension.php:52
+#: themewant-product-gallery/admin/settings/fields/dimension.php:52
+msgid "Height"
+msgstr ""
+
+#: admin/settings/fields/dimensionsgap.php:18
+#: themewant-product-gallery/admin/settings/fields/dimensionsgap.php:18
+msgid "Horizontal Gap"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://themewant.com/"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://easygallery.reactheme.com/"
+msgstr ""
+
+#: admin/class-woocommerce-hooks.php:157
+#: themewant-product-gallery/admin/class-woocommerce-hooks.php:157
+msgid "Image Gallery"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:228
+#: admin/settings/posttype/easy-post-type.php:273
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:228
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:273
+msgid "Invalid layout ID."
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:95
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:95
+msgctxt "layout"
+msgid "Add New"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:470
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:470
+msgid "Lightbox"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:97
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:97
+msgid "New Layout"
+msgstr ""
+
+#: includes/helper-function.php:476
+#: themewant-product-gallery/includes/helper-function.php:476
+msgid "Next"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:104
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:104
+msgid "No layouts found in Trash."
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:103
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:103
+msgid "No layouts found."
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:102
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:102
+msgid "Parent Layouts:"
+msgstr ""
+
+#: includes/helper-function.php:475
+#: themewant-product-gallery/includes/helper-function.php:475
+msgid "Play"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:91
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:91
+msgctxt "post type general name"
+msgid "Layouts"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:92
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:92
+msgctxt "post type singular name"
+msgid "Layout"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:489
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:489
+msgid "Preview Slider"
+msgstr ""
+
+#: includes/helper-function.php:474
+#: themewant-product-gallery/includes/helper-function.php:474
+msgid "Previous"
+msgstr ""
+
+#: includes/helper-function.php:102
+#: themewant-product-gallery/includes/helper-function.php:102
+msgid "Product 360 View Gallery (optional)"
+msgstr ""
+
+#: public/includes/class-woo-gallery-view.php:115
+#: themewant-product-gallery/public/includes/class-woo-gallery-view.php:115
+msgid "Product not found"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:491
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:491
+msgid "Product Zoom"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:258
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:258
+msgid "Products saved successfully."
+msgstr ""
+
+#: admin/class-woocommerce-hooks.php:223
+#: themewant-product-gallery/admin/class-woocommerce-hooks.php:223
+msgid "Remove all"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:324
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:324
+msgid "Save"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:541
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:541
+msgid "Save Settings"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:101
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:101
+msgid "Search Layouts"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:253
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:253
+msgid "Selected products are already assigned to other layouts."
+msgstr ""
+
+#: includes/class-easy-woo-gallery.php:121
+#: themewant-product-gallery/includes/class-easy-woo-gallery.php:121
+msgid "Settings"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:467
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:467
+msgid "Slider"
+msgstr ""
+
+#: admin/settings/fields/border.php:27
+#: themewant-product-gallery/admin/settings/fields/border.php:27
+msgid "Style"
+msgstr ""
+
+#. Author of the plugin
+msgid "Themewant"
+msgstr ""
+
+#. Name of the plugin
+msgid "Themewant Product Gallery"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Themewant Product Gallery plugin allows you to add extra images for each "
+"product variation, so customers can view different images when switching "
+"between variations. Instantly upgrade the default WooCommerce product "
+"gallery into an attractive thumbnail-based gallery slider on the single "
+"product page to help boost sales."
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:490
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:490
+msgid "Thumb Slider"
+msgstr ""
+
+#: admin/settings/fields/dimensionsgap.php:33
+#: themewant-product-gallery/admin/settings/fields/dimensionsgap.php:33
+msgid "Vertical Gap"
+msgstr ""
+
+#: admin/class-woo-product-gallery-admin.php:472
+#: themewant-product-gallery/admin/class-woo-product-gallery-admin.php:472
+msgid "Video"
+msgstr ""
+
+#: admin/class-woocommerce-hooks.php:105
+#: themewant-product-gallery/admin/class-woocommerce-hooks.php:105
+msgid "Video Link"
+msgstr ""
+
+#: admin/settings/posttype/easy-post-type.php:99
+#: themewant-product-gallery/admin/settings/posttype/easy-post-type.php:99
+msgid "View Layout"
+msgstr ""
+
+#: admin/settings/fields/border.php:17 admin/settings/fields/dimension.php:56
+#: themewant-product-gallery/admin/settings/fields/border.php:17
+#: themewant-product-gallery/admin/settings/fields/dimension.php:56
+msgid "Width"
+msgstr ""
+
+#: admin/class-woocommerce-hooks.php:107
+#: themewant-product-gallery/admin/class-woocommerce-hooks.php:107
+msgid ""
+"You can add  YouTube, vimeo,facebook,dailymotion, self hosted Video Link"
+msgstr ""

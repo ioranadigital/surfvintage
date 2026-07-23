@@ -1,0 +1,561 @@
+@charset "UTF-8";
+.eccw-template-2.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select {
+  border: 1px solid #EBEBEB;
+  margin-top: 10px;
+}
+.eccw-template-2.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select li img {
+  border-radius: 0;
+  order: unset;
+}
+.eccw-template-2.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select li span {
+  font-weight: 500;
+}
+.eccw-template-2 .easy_currency_switcher_form .easy-currency-switcher-select {
+  color: #000000;
+  background: #FFFFFF;
+}
+.eccw-template-2 .easy_currency_switcher_form .easy-currency-switcher-select li.selected, .eccw-template-2 .easy_currency_switcher_form .easy-currency-switcher-select li:hover {
+  color: #000;
+}
+
+@keyframes growOut {
+  0% {
+    transform: translateY(-6px) scaleY(0.85);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scaleY(1);
+    opacity: 1;
+  }
+}
+@keyframes growOutUp {
+  0% {
+    transform: translateY(6px) scaleY(0.85);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scaleY(1);
+    opacity: 1;
+  }
+}
+.easy-currency-switcher p {
+  margin: 0 !important;
+}
+.easy-currency-switcher .easy_currency_switcher_form {
+  position: relative;
+  line-height: 0;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle {
+  cursor: pointer;
+  border-top: 1px solid #dcdfe6;
+  border-right: 1px solid #dcdfe6;
+  border-bottom: 1px solid #dcdfe6;
+  border-left: 1px solid #dcdfe6;
+  display: flex;
+  align-items: center;
+  width: 220px;
+  justify-content: space-between;
+  height: 40px;
+  line-height: 14px;
+  background: #ffffff;
+  border-radius: 4px;
+  padding-left: 10px;
+  padding-right: 10px;
+  color: #181823;
+  position: relative;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle:focus {
+  outline: none;
+  box-shadow: none;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle .dropdown-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 8px;
+  width: 8px;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle .dropdown-icon::before, .easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle .dropdown-icon:after {
+  content: "";
+  position: absolute;
+  bottom: 0px;
+  width: 0.15rem;
+  height: 100%;
+  transition: all 0.2s;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle .dropdown-icon::before {
+  left: -2px;
+  transform: rotate(-45deg);
+  background-color: #ccc;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle .dropdown-icon::after {
+  left: 3px;
+  transform: rotate(45deg);
+  background-color: #ccc;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle .easy-currency-elements {
+  display: flex;
+  align-items: center;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+  padding-right: 20px;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-toggle .flag {
+  width: 35px;
+  height: auto;
+}
+.easy-currency-switcher .easy_currency_switcher_form.open .dropdown-icon::before {
+  left: -2px;
+  transform: rotate(45deg);
+}
+.easy-currency-switcher .easy_currency_switcher_form.open .dropdown-icon::after {
+  left: 3px;
+  transform: rotate(-45deg);
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select {
+  position: absolute;
+  width: 218px;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  max-height: 80vh;
+  overflow-y: auto;
+  top: 100%;
+  left: 0;
+  perspective: 1000px;
+  display: none;
+  overflow-x: hidden;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select::after {
+  border-color: currentColor;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select.open {
+  animation: growOut 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: top center;
+  align-content: center;
+  line-height: normal;
+  display: block;
+  z-index: 99;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select.open::after {
+  border-color: currentColor;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select.drop-up {
+  top: auto;
+  bottom: 100%;
+  transform-origin: bottom center;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select.drop-up.open {
+  animation: growOutUp 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: bottom center;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select li {
+  color: #181823;
+  font-family: inter;
+  font-weight: 600;
+  font-size: initial;
+  text-align: center;
+  border-bottom: 1px solid #dfdfdf;
+  -moz-column-gap: 5px;
+       column-gap: 5px;
+  border-radius: 0;
+  transform: translateX(0);
+  justify-content: flex-start;
+  padding: 9px 6px 9px 10px;
+  height: unset;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select li.selected {
+  background: #e5e5e5;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select li:hover {
+  background: #e5e5e5;
+}
+.easy-currency-switcher .easy_currency_switcher_form .easy-currency-switcher-select.list li img {
+  width: 35px;
+  height: auto;
+}
+.easy-currency-switcher.eccw-template-1 .easy-currency-switcher-select {
+  margin-top: 10px;
+}
+.easy-currency-switcher.eccw-template-1 .easy-currency-switcher-select.drop-up {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+.easy-currency-switcher.eccw-template-1 .easy-currency-switcher-select::after {
+  border-color: currentColor;
+}
+.easy-currency-switcher.eccw-template-1 .easy-currency-switcher-select li {
+  border: none;
+  padding: 10px 6px 3px 10px;
+}
+.easy-currency-switcher.eccw-template-1 .easy-currency-switcher-select li:last-child {
+  padding-bottom: 10px;
+}
+.easy-currency-switcher.eccw-template-1 .easy-currency-switcher-select li span {
+  font-size: 14px;
+}
+.easy-currency-switcher.eccw-template-1 .easy-currency-switcher-select.list li img {
+  width: 35px;
+  height: auto;
+  order: -1;
+  border-radius: 0;
+}
+
+.eccw-template-1 .easy-currency-switcher-select {
+  background: #e5e5e5;
+  border: 1px solid #dfdfdf;
+}
+.eccw-template-1 .easy-currency-switcher-select.list li.selected, .eccw-template-1 .easy-currency-switcher-select.list li:hover {
+  color: #000;
+}
+
+.easy-currency-switcher-auto-select form {
+  cursor: auto !important;
+}
+
+.easy-currency-switcher-select {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.easy-currency-switcher-select.list li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  justify-content: end;
+  padding: 6px 6px 6px 20px;
+  transform: translatex(-8px);
+  background: #fff;
+  border-radius: 0 20px 20px 0;
+  transition: all 0.3s;
+  color: #000000;
+}
+.easy-currency-switcher-select.list li img {
+  height: 32px;
+  width: 32px;
+  max-width: 100%;
+  border-radius: 50%;
+  order: 3;
+}
+.easy-currency-switcher-select.list li:hover {
+  transform: translatex(0);
+  background: #000;
+  color: #FFFFFF;
+}
+.easy-currency-switcher-select.list li span {
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.easy-currency-switcher-select.list li.selected {
+  transform: translatex(0);
+  background: #000;
+  color: #FFFFFF;
+}
+.easy-currency-switcher-auto-select {
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 50%;
+  transform: translatey(-50%);
+}
+
+.easy-currency-switcher-auto-select.eccw-position-right {
+  right: 0;
+  left: unset;
+}
+.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li {
+  padding: 6px 20px 6px 12px;
+  transform: translatex(8px);
+  background: #EFEFEF;
+  border-radius: 20px 0 0 20px;
+  transition: all 0.3s;
+  justify-content: flex-start;
+}
+.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li:hover {
+  transform: translatex(0);
+  background: #000;
+}
+.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li:hover span {
+  color: #FFFFFF;
+}
+.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li img {
+  order: unset;
+}
+.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li span {
+  color: #000;
+}
+.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li.selected {
+  transform: translatex(0);
+  background: #000;
+}
+.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li.selected span {
+  color: #FFFFFF;
+}
+
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right {
+  position: fixed;
+  z-index: 1;
+  right: 0;
+  left: unset;
+  top: 50%;
+  transform: translatey(-50%);
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list {
+  transform: translatex(60.6%);
+  transition: all 0.3s;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list:hover {
+  transform: translateX(0);
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li {
+  padding: 0;
+  background: #EAEAEA;
+  transform: translatex(0);
+  border-radius: 0;
+  transition: all 0.3s;
+  justify-content: flex-start;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li:hover {
+  transform: translatex(0);
+  background: #FFEEEF;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li:hover span.eccw-side-country-code {
+  background: #F32837;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li img {
+  order: unset;
+  height: auto;
+  border-radius: 0;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li span {
+  color: #000;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li span.eccw-side-country-code {
+  background: #000000;
+  color: #FFFFFF;
+  width: 45px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  order: -1;
+  transition: all 0.3s;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li.selected {
+  background: #FFEEEF;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li.selected span.eccw-side-country-code {
+  background: #F32837;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left {
+  position: fixed;
+  z-index: 1;
+  right: unset;
+  left: 0;
+  top: 50%;
+  transform: translatey(-50%);
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list {
+  transform: translatex(-60.6%);
+  transition: all 0.3s;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list:hover {
+  transform: translateX(0);
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li {
+  padding: 0;
+  background: #EAEAEA;
+  transform: translatex(0);
+  border-radius: 0;
+  transition: all 0.3s;
+  justify-content: flex-end;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li:hover {
+  transform: translatex(0);
+  background: #FFEEEF;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li:hover span.eccw-side-country-code {
+  background: #F32837;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li img {
+  order: unset;
+  height: auto;
+  border-radius: 0;
+  order: 2;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li span {
+  color: #000;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li span.eccw-side-country-code {
+  background: #000000;
+  color: #FFFFFF;
+  width: 45px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  order: 3;
+  transition: all 0.3s;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li.selected {
+  background: #FFEEEF;
+}
+.eccw-sticky-template-2.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li.selected span.eccw-side-country-code {
+  background: #F32837;
+}
+
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list {
+  transform: translatex(0);
+  transition: all 0.3s;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list:hover {
+  transform: translateX(0);
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li {
+  padding: 0 10px;
+  background: #EAEAEA;
+  transform: translatex(0);
+  border-radius: 0;
+  transition: all 0.3s;
+  justify-content: flex-start;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li:hover {
+  transform: translatex(0);
+  background: #FFEEEF;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li img {
+  order: unset;
+  height: auto;
+  border-radius: 0;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li span {
+  color: #000;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li span.eccw-side-country-code {
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  transition: all 0.3s;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-right .easy-currency-switcher-select.list li.selected {
+  background: #FFEEEF;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left {
+  position: fixed;
+  z-index: 1;
+  right: unset;
+  left: 0;
+  top: 50%;
+  transform: translatey(-50%);
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list {
+  transform: translatex(0);
+  transition: all 0.3s;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list:hover {
+  transform: translateX(0);
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li {
+  padding: 0 10px;
+  background: #EAEAEA;
+  transform: translatex(0);
+  border-radius: 0;
+  transition: all 0.3s;
+  justify-content: flex-end;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li:hover {
+  transform: translatex(0);
+  background: #FFEEEF;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li img {
+  order: unset;
+  height: auto;
+  border-radius: 0;
+  order: 2;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li span {
+  color: #000;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li span.eccw-side-country-code {
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  transition: all 0.3s;
+  order: 1;
+}
+.eccw-sticky-template-3.easy-currency-switcher-auto-select.eccw-position-left .easy-currency-switcher-select.list li.selected {
+  background: #FFEEEF;
+}
+
+.wp-block-woocommerce-add-to-cart-form .easy-currency-switcher,
+.entry-summary .easy-currency-switcher {
+  margin-bottom: 20px;
+}
+
+.easy-currency-switcher.easy-currency-switcher-converter-widget .easy-currency-switcher-toggle-pro {
+  border-bottom: none !important;
+}
+
+/* Dropdown Popup Switcher (toggle button) — always-visible, loaded globally.
+   The popup modal styles live in popup.css (loaded conditionally). */
+.easy-currency-popup-switcher {
+  display: inline-block;
+  position: relative;
+  line-height: 1;
+}
+.easy-currency-popup-switcher .easy-currency-switcher-toggle {
+  cursor: pointer;
+  border: 1px solid #dcdfe6;
+  display: inline-flex;
+  align-items: center;
+  min-width: 130px;
+  height: 40px;
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 6px 14px;
+  color: #181823;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 1;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.easy-currency-popup-switcher .easy-currency-switcher-toggle:hover, .easy-currency-popup-switcher .easy-currency-switcher-toggle:focus {
+  outline: none;
+  border-color: #c4c8cf;
+  box-shadow: 0 0 0 2px rgba(24, 24, 35, 0.05);
+}
+.easy-currency-popup-switcher .easy-currency-elements {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.easy-currency-popup-switcher .easy-currency-elements .flag {
+  width: 22px;
+  height: 16px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 2px;
+  display: block;
+}
+.easy-currency-popup-switcher .easy-country-code {
+  font-weight: 600;
+}
+.easy-currency-popup-switcher .easy-country-symbol,
+.easy-currency-popup-switcher .easy-country-name {
+  color: #5b6271;
+}
+
+/* Keep the popup modal hidden by default so it never flashes on page load,
+   even before the conditional popup.css finishes loading. It becomes visible
+   only when JS adds the .is-open class (full modal styles are in popup.css). */
+.easy-currency-popup-modal {
+  display: none;
+}
+.easy-currency-popup-modal.is-open {
+  display: flex;
+}

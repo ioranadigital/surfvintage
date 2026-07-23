@@ -1,0 +1,33 @@
+# WordPress core (se reinstala desde la imagen Docker, no se versiona)
+htdocs/wp-admin/
+htdocs/wp-includes/
+htdocs/wp-*.php
+htdocs/index.php
+htdocs/license.txt
+htdocs/readme.html
+htdocs/xmlrpc.php
+
+# Config y credenciales
+htdocs/wp-config.php
+.env
+.env.local
+*.env.local
+
+# Contenido generado por WordPress (cachés, uploads pesados, backups)
+htdocs/wp-content/cache/
+htdocs/wp-content/uploads/
+htdocs/wp-content/upgrade/
+htdocs/wp-content/backup*/
+htdocs/wp-content/*.sql
+htdocs/wp-content/debug.log
+
+# Dependencias
+node_modules/
+
+# Datos de contenedores (bind mounts locales)
+db_data/
+redis_data/
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1066 @@
+# Translation of Plugins - Broken Link Checker by AIOSEO – Easily Fix/Monitor Internal and External links - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Broken Link Checker by AIOSEO – Easily Fix/Monitor Internal and External links - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-04 13:34:44+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Broken Link Checker by AIOSEO – Easily Fix/Monitor Internal and External links - Stable (latest release)\n"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: app/Admin/Admin.php:461
+msgid "Rate %1$s"
+msgstr "Valora %1$s"
+
+#. Plugin Name of the plugin
+#: aioseo-broken-link-checker.php
+msgid "Broken Link Checker by AIOSEO"
+msgstr "Comprobador de enlaces rotos de AIOSEO"
+
+#: app/Admin/Admin.php:581
+msgid "Give us a 5-star rating!"
+msgstr "¡Danos una valoración de 5 estrellas!"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker"), - 2 - This
+#. placeholder will be replaced with star icons, - 3 - "WordPress.org" - 4 -
+#. The plugin name ("Broken Link Checker").
+#: app/Admin/Admin.php:598
+msgid "Please rate %1$s %2$s on %3$s to help us spread the word. Thank you!"
+msgstr "Por favor, valora %1$s con %2$s en %3$s para ayudarnos a correr la voz. ¡Gracias!"
+
+#. Translators: 1 - WP Core version number, 2 - BLC version number.
+#: app/Admin/Admin.php:610
+msgid "WordPress %1$s | BLC %2$s"
+msgstr "WordPress %1$s | BLC %2$s"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: app/Admin/Notices/NotConnected.php:66
+msgid "Your site is not connected with %1$s. %2$sConnect now%3$s to start scanning for broken links and fix them to improve your SEO."
+msgstr "Tu sitio no está conectado con %1$s. %2$sConéctate ahora%3$s para empezar a explorar los enlaces rotos y corregirlos para mejorar tu SEO."
+
+#: app/Admin/Notices/Review.php:88
+msgid "I already did"
+msgstr "Ya lo hice"
+
+#: languages/broken-link-checker-seo.php:9
+msgid "(re)check"
+msgstr "(re)comprobar"
+
+#: languages/broken-link-checker-seo.php:12
+msgid "(Re)check"
+msgstr "(Re)comprobar"
+
+#: languages/broken-link-checker-seo.php:51
+msgid "404 Monitoring"
+msgstr "Vigilancia de 404s"
+
+#: languages/broken-link-checker-seo.php:78
+msgid "Add Redirect"
+msgstr "Añadir redirección"
+
+#: languages/broken-link-checker-seo.php:127
+msgid "Automatic Redirects"
+msgstr "Redirecciones automáticas"
+
+#. Translators: 1 - Opening HTML span tag, 2 - Closing HTML span tag.
+#: languages/broken-link-checker-seo.php:166
+msgid "Choose whether broken links should be marked on the frontend when you are logged in. Broken links will be underlined in red like %1$sthis%2$s."
+msgstr "Elige si los enlaces rotos deben marcarse en la vista pública cuando estés conectado. Los enlaces rotos se subrayarán en rojo %1$scomo este%2$s."
+
+#: languages/broken-link-checker-seo.php:272
+msgid "Fast Server Redirects"
+msgstr "Redirecciones rápidas del servidor"
+
+#: languages/broken-link-checker-seo.php:291
+msgid "Full Site Redirects"
+msgstr "Redirecciones completas del sitio"
+
+#: languages/broken-link-checker-seo.php:331
+msgid "Highlight Broken Links"
+msgstr "Resaltar enlaces rotos"
+
+#: languages/broken-link-checker-seo.php:482
+msgid "Redirect Monitoring"
+msgstr "Vigilancia de redirecciones"
+
+#: languages/broken-link-checker-seo.php:488
+msgid "Redirection Manager by AIOSEO is a premium addon that lets you easily create redirects for broken links to avoid confusing search engines & users and prevent losing backlinks."
+msgstr "Redirection manager by AIOSEO es una extensión premium que te permite crear fácilmente redireccionamientos de enlaces rotos para evitar confundir a los motores de búsqueda y a los usuarios y evitar la pérdida de backlinks."
+
+#: languages/broken-link-checker-seo.php:543
+msgid "Site Aliases"
+msgstr "Alias del sitio"
+
+#. Translators: 1 - Opening HTML link tag, 2 - Closing HTML link tag.
+#: languages/broken-link-checker-seo.php:602
+msgid "The link could not be removed successfully. Please try again or remove the link by %1$sediting the post%2$s manually."
+msgstr "No se ha podido quitar correctamente el enlace. %1$sPor favor, inténtalo de nuevo o elimina el enlace editando la entrada%2$s manualmente."
+
+#. Translators: 1 - Opening HTML link tag, 2 - Closing HTML link tag.
+#: languages/broken-link-checker-seo.php:607
+msgid "The link could not be updated successfully. Please try again or update the link by %1$sediting the post%2$s manually."
+msgstr "El enlace no se ha podido actualizar correctamente. %1$sPor favor, inténtalo de nuevo o actualiza el enlace editando manualmente la entrada%2$s ."
+
+#: languages/broken-link-checker-seo.php:610
+msgid "The links could not be removed successfully. Please try again or remove the links by editing the posts manually."
+msgstr "No se han podido eliminar correctamente los enlaces. Por favor, inténtalo de nuevo o quita los enlaces editando las entradas manualmente."
+
+#. Translators: 1 - An amount of time (e.g. "2 days" or "1 hour, 2 minutes and
+#. 3 seconds"), 2 - An amount of days (e.g. "2 days").
+#: languages/broken-link-checker-seo.php:637
+msgid "This link has been broken for %1$s. It will be checked again in %2$s."
+msgstr "Este enlazar se ha roto para %1$s. Se volverá a comprobar en %2$s."
+
+#. Translators: 1 - An amount of time (e.g. "2 days" or "1 hour, 2 minutes and
+#. 3 seconds").
+#: languages/broken-link-checker-seo.php:641
+msgid "This link has been broken for %1$s. It will be checked again today."
+msgstr "Este enlace no funciona en %1$s. Se volverá a comprobar hoy."
+
+#. Translators: 1 - An amount of days.
+#: languages/broken-link-checker-seo.php:657
+msgid "This link will be checked again in %1$s."
+msgstr "Este enlace se volverá a comprobar en %1$s."
+
+#: languages/broken-link-checker-seo.php:660
+msgid "This link will be checked again today."
+msgstr "Este enlace se volverá a comprobar hoy."
+
+#: languages/broken-link-checker-seo.php:716
+msgid "Unlock AIOSEO Redirects on Your Site"
+msgstr "Desbloquea los AIOSEO Redirects en tu sitio"
+
+#: languages/broken-link-checker-seo.php:719
+msgid "Unlock Redirects"
+msgstr "Desbloquear redirecciones"
+
+#. Translators: 1 - The singular label for a post type (e.g 'Post', 'Page',
+#. 'Product', etc.).
+#: languages/broken-link-checker-seo.php:245
+msgid "Edit %1$s"
+msgstr "Editar %1$s"
+
+#. Translators: 1 - The singular label for a post type (e.g 'Post', 'Page',
+#. 'Product', etc.).
+#: languages/broken-link-checker-seo.php:747
+msgid "View %1$s"
+msgstr "Ver %1$s"
+
+#: languages/broken-link-checker-seo.php:72
+msgid "Add any domains you want to exclude from being checked, one per line. Do not include the scheme or \"www\" part of the domain (e.g. enter \"aioseo.com\" instead of \"https://aioseo.com\" or \"www.aioseo.com\")."
+msgstr "Añade los dominios que no quieras que se comprueben, uno por línea. No incluyas el esquema ni la parte «www» del dominio (por ejemplo, introduce «aioseo.com» en lugar de «https://aioseo.com» o «www.aioseo.com»)."
+
+#: languages/broken-link-checker-seo.php:266
+msgid "Exclude Domains"
+msgstr "Excluir dominios"
+
+#: languages/broken-link-checker-seo.php:340
+msgid "Improve your WordPress email deliverability and make sure that your website emails reach user’s inbox with the #1 SMTP plugin for WordPress. Over 3 million websites use it to fix WordPress email issues."
+msgstr "Mejora la entrega de tu correo electrónico de WordPress y asegúrate de que los correos electrónicos de tu web lleguan a la bandeja de entrada de los usuarios con el plugin SMTP número 1 para WordPress. Más de 3 millones de webs lo usan para corregir los problemas del correo electrónico de WordPress."
+
+#: languages/broken-link-checker-seo.php:352
+msgid "Install Free Plugin"
+msgstr "Instalar plugin gratuito"
+
+#: languages/broken-link-checker-seo.php:355
+msgid "Instantly get more subscribers, leads, and sales with the #1 conversion optimization toolkit. Create high converting popups, announcement bars, spin a wheel, and more with smart targeting and personalization."
+msgstr "Obtén instantáneamente más suscriptores, clientes potenciales y ventas con el paquete de herramientas número 1 de optimización de conversión. Crea ventanas emergentes de alta conversión, barras de anuncios, ruletas y más con orientación inteligente y personalización."
+
+#: languages/broken-link-checker-seo.php:374
+msgid "Leading WordPress backup & site migration plugin. Over 1,500,000+ smart website owners use Duplicator to make reliable and secure WordPress backups to protect their websites. It also makes website migration really easy."
+msgstr "Plugin líder de copia de seguridad y migración de sitios WordPress. Más de 1 500 000 propietarios de web inteligentes usan Duplicator para realizar copias de seguridad confiables y seguras de WordPress para proteger sus webs. También hace que la migración de la web sea realmente fácil."
+
+#: languages/broken-link-checker-seo.php:389
+msgid "Link Status Detail"
+msgstr "Detalle del estado del enlace"
+
+#: languages/broken-link-checker-seo.php:398
+msgid "Links are being checked for the first time"
+msgstr "Los enlaces se están comprobando por primera vez"
+
+#: languages/broken-link-checker-seo.php:401
+msgid "Loading..."
+msgstr "Cargando…"
+
+#: languages/broken-link-checker-seo.php:413
+msgid "No results found."
+msgstr "No se han encontrado resultados."
+
+#: languages/broken-link-checker-seo.php:470
+msgid "Posts"
+msgstr "Entradas"
+
+#: languages/broken-link-checker-seo.php:576
+msgid "The best drag & drop WordPress form builder. Easily create beautiful contact forms, surveys, payment forms, and more with our 1000+ form templates. Trusted by over 6 million websites as the best forms plugin."
+msgstr "El mejor maquetador de formularios arrastrar y soltar de WordPress. Crea fácilmente bonitos formularios de contacto, encuestas, formularios de pago y mucho más con nuestras más de 1000 plantillas de formularios. Confiado por más de 6 millones de webs como el mejor plugin de formularios."
+
+#: languages/broken-link-checker-seo.php:585
+msgid "The fastest drag & drop landing page builder for WordPress. Create custom landing pages without writing code, connect them with your CRM, collect subscribers, and grow your audience. Trusted by 1 million sites."
+msgstr "El maquetador de arrastrar y soltar para páginas de destino más rápido para WordPress. Crea páginas de destino personalizadas sin escribir código, conéctalas con tu CRM, recopila suscriptores y haz crecer tu audiencia. Con la confianza de 1 millón de sitios."
+
+#: languages/broken-link-checker-seo.php:588
+msgid "The leading WordPress analytics plugin that shows you how people find and use your website, so you can make data driven decisions to grow your business. Properly set up Google Analytics without writing code."
+msgstr "El plugin líder de analítica para WordPress, que te muestra cómo la gente encuentra y usa tu web, para que puedas tomar decisiones basadas en datos para hacer crecer tu negocio. Configura correctamente Google Analytics sin tener que escribir código."
+
+#: languages/broken-link-checker-seo.php:674
+msgid "Top-rated WordPress donation and fundraising plugin. Over 10,000+ non-profit organizations and website owners use Charitable to create fundraising campaigns and raise more money online."
+msgstr "Plugin de donación y recaudación de fondos de WordPress mejor calificado. Más de 10 000 organizaciones sin fines de lucro y propietarios de web usan Charitable para crear campañas de recaudación de fondos y recaudar más dinero en línea."
+
+#. Translators: 1 - A number of posts.
+#: languages/broken-link-checker-seo.php:751
+msgid "View %d Posts"
+msgstr "Ver %d entradas"
+
+#. Translators: 1 - Total number of posts.
+#: languages/broken-link-checker-seo.php:755
+msgid "View All %1$s Posts"
+msgstr "Ver todas las %1$s entradas"
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/broken-link-checker-seo.php:787
+msgid "Yes, I want to %1$s this post"
+msgstr "Sí, quiero %1$s esta entrada"
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/broken-link-checker-seo.php:116
+msgid "Are you sure you want to %1$s this post?"
+msgstr "¿Estás seguro de que quieres %1$s esta entrada?"
+
+#: languages/broken-link-checker-seo.php:130
+msgid "Back to All Links"
+msgstr "Volver a todos los enlaces"
+
+#: languages/broken-link-checker-seo.php:142
+msgid "Boost your sales and conversions by up to 15% with real-time social proof notifications. TrustPulse helps you show live user activity and purchases to help convince other users to purchase."
+msgstr "Aumenta tus ventas y conversiones hasta un 15 % con avisos de prueba social en tiempo real. TrustPulse te ayuda a mostrar en vivo la actividad y las compras de los usuarios para ayudar a convencer a otros usuarios para que compren."
+
+#: languages/broken-link-checker-seo.php:200
+msgid "delete"
+msgstr "borrar"
+
+#: languages/broken-link-checker-seo.php:206
+msgid "Depending on the number of links that need to be checked, this process can take some time. You can safely leave this page and check back later."
+msgstr "Dependiendo del número de enlaces que haya que comprobar, este proceso puede llevar algún tiempo. Puedes dejar esta página y comprobarlo más tarde."
+
+#: languages/broken-link-checker-seo.php:232
+msgid "Easily display Facebook content on your WordPress site without writing any code. Comes with multiple templates, ability to embed albums, group content, reviews, live videos, comments, and reactions."
+msgstr "Muestra fácilmente contenido de Facebook en WordPress sin escribir nada de código. Viene con varias plantillas, posibilidad de incrustar álbumes, contenido de grupos, reseñas, vídeos en directo, comentarios y reacciones."
+
+#: languages/broken-link-checker-seo.php:235
+msgid "Easily display Instagram content on your WordPress site without writing any code. Comes with multiple templates, ability to show content from multiple accounts, hashtags, and more. Trusted by 1 million websites."
+msgstr "Muestra fácilmente el contenido de Instagram en tu sitio WordPress sin escribir ningún código. Viene con múltiples plantillas, la capacidad de mostrar el contenido de múltiples cuentas, hashtags y más. Con la confianza de 1 millón webs."
+
+#: languages/broken-link-checker-seo.php:238
+msgid "Easily display Twitter content in WordPress without writing any code. Comes with multiple layouts, ability to combine multiple Twitter feeds, Twitter card support, tweet moderation, and more."
+msgstr "Muestra fácilmente contenido de Twitter en WordPress sin escribir nada de código. Viene con varios diseños, posibilidad de combinar varios feeds de Twitter, compatibilidad con tarjetas de Twitter, moderación de tuits y más."
+
+#: languages/broken-link-checker-seo.php:241
+msgid "Easily display YouTube videos on your WordPress site without writing any code. Comes with multiple layouts, ability to embed live streams, video filtering, ability to combine multiple channel videos, and more."
+msgstr "Muestra fácilmente vídeos de YouTube en WordPress sin escribir nada de código. Viene con varios diseños, posibilidad de incrustar transmisiones en directo, filtrado de vídeos, posibilidad de combinar varios canales de vídeo y más."
+
+#: languages/broken-link-checker-seo.php:248
+msgid "Edit Anchor"
+msgstr "Editar Ancla"
+
+#: languages/broken-link-checker-seo.php:294
+msgid "Future proof your WordPress customizations with the most popular code snippet management plugin for WordPress. Trusted by over 1,500,000+ websites for easily adding code to WordPress right from the admin area."
+msgstr "Prepara tus personalizaciones de WordPress para el futuro con el plugin de gestión de fragmentos de código más popular para WordPress. Con la confianza de más de 1500000 webs para añadir fácilmente código a WordPress directamente desde el área de administración."
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/broken-link-checker-seo.php:524
+msgid "Select which Post Types you want to enable %1$s for."
+msgstr "Selecciona los tipos de contenido para los que quieres activar %1$s ."
+
+#. Plugin URI of the plugin
+#: aioseo-broken-link-checker.php
+msgid "https://aioseo.com/broken-link-checker"
+msgstr "https://aioseo.com/broken-link-checker"
+
+#. Description of the plugin
+#: aioseo-broken-link-checker.php
+msgid "Monitor and test all internal and external links on your site for broken links. By AIOSEO, the original SEO plugin for WordPress."
+msgstr "Supervisa y comprueba todos los enlaces internos y externos de tu sitio en busca de enlaces rotos. Por AIOSEO, el plugin de SEO original para WordPress."
+
+#. Author of the plugin
+#: aioseo-broken-link-checker.php
+msgid "All in One SEO Team"
+msgstr "All in One SEO Team"
+
+#. Author URI of the plugin
+#: aioseo-broken-link-checker.php
+msgid "https://aioseo.com"
+msgstr "https://aioseo.com"
+
+#: app/Admin/Admin.php:131 app/Admin/Admin.php:132
+#: languages/broken-link-checker-seo.php:148
+msgid "Broken Links"
+msgstr "Enlaces rotos"
+
+#: app/Admin/Admin.php:218 app/Admin/Admin.php:219
+#: languages/broken-link-checker-seo.php:530
+msgid "SEO Settings"
+msgstr "Ajustes de SEO"
+
+#: app/Admin/Admin.php:232 app/Admin/Admin.php:233
+#: languages/broken-link-checker-seo.php:57
+msgid "About Us"
+msgstr "Sobre nosotros"
+
+#. Translators: This is an action link users can click to open our support.
+#: app/Admin/Admin.php:483
+msgid "Support"
+msgstr "Soporte"
+
+#. Translators: This is an action link users can click to open our
+#. documentation page.
+#: app/Admin/Admin.php:488
+msgid "Documentation"
+msgstr "Documentación"
+
+#: app/Api/Plugins.php:27
+msgid "Installation failed. Please check permissions and try again."
+msgstr "La instalación falló. Por favor, comprueba los permisos e inténtalo de  nuevo."
+
+#: app/Api/Plugins.php:89
+msgid "Deactivation failed. Please check permissions and try again."
+msgstr "La desactivación falló. Por favor, comprueba los permisos e inténtalo de  nuevo."
+
+#: app/BrokenLinkChecker.php:273
+msgid "Plugin is missing required dependencies. Please contact support for more information."
+msgstr "Al plugin le faltan las dependencias requeridas. Por favor, contacta con soporte para obtener más información."
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 -
+#. Opening HTML link tag, 4 - Closing HTML link tag.
+#: app/init/notices.php:23
+msgid "Your site is running an %1$sinsecure version%2$s of PHP that is no longer supported. Please contact your web hosting provider to update your PHP version or switch to a %3$srecommended WordPress hosting company%4$s."
+msgstr "Tu sitio está ejecutando una %1$sversión insegura%2$s de PHP que ya no es recube soporte. Por favor, contacta con tu proveedor de alojamiento web para actualizar tu versión de PHP o cambia a una %3$sempresa de alojamiento de WordPress recomendada%4$s."
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. short plugin name ("AIOSEO"), 4 - Opening HTML link tag, 5 - Closing HTML
+#. link tag.
+#: app/init/notices.php:44
+msgid "%1$sNote:%2$s %3$s plugin is disabled on your site until you fix the issue. %4$sRead more for additional information.%5$s"
+msgstr "%1$sNota:%2$s El plugin %3$s se ha desactivado en tu sitio hasta que soluciones el problema. %4$sLeer más para información adicional.%5$s"
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. plugin name ("All in One SEO").
+#: app/init/notices.php:159
+msgid "Your site is running an %1$sinsecure version%2$s of WordPress that is no longer supported. Please update your site to the latest version of WordPress in order to continue using %3$s."
+msgstr "Tu sitio está ejecutando una %1$sversión no segura%2$s de WordPress que ya no es recibe soporte. Por favor, actualiza tu sitio a la última versión de WordPress para poder seguir usando %3$s."
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. short plugin name ("AIOSEO"), 4 - The WordPress version, 5 - The current
+#. year, 6 - Opening HTML link tag, 7 - Closing HTML link tag.
+#: app/init/notices.php:175
+msgid "%1$sNote:%2$s %3$s will be discontinuing support for WordPress versions older than version %4$s by the end of %5$s. %6$sRead more for additional information.%7$s"
+msgstr "%1$sNota:%2$s %3$s dejará de ser compatible con las versiones de WordPress anteriores a la %4$s a finales de %5$s. %6$sLee más para obtener información adicional.%7$s"
+
+#: app/Standalone/SetupWizard.php:64 app/Standalone/SetupWizard.php:65
+msgid "Setup Wizard"
+msgstr "Asistente de configuración"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: app/Standalone/SetupWizard.php:166
+msgid "%1$s &rsaquo; Setup Wizard"
+msgstr "%1$s &rsaquo; Asistente de configuración"
+
+#: app/Traits/Helpers/Vue.php:275
+msgid "All"
+msgstr "Todos"
+
+#: app/Traits/Helpers/Vue.php:281 languages/broken-link-checker-seo.php:145
+msgid "Broken"
+msgstr "Rotos"
+
+#: app/Traits/Helpers/Vue.php:287
+msgid "Redirects"
+msgstr "Redirecciones"
+
+#: app/Traits/Helpers/Vue.php:305
+msgid "Dismissed"
+msgstr "Descartados"
+
+#: app/Traits/Helpers/Wp.php:91
+msgid "Attachments"
+msgstr "Adjuntos"
+
+#. Translators: 1 - An amount of days.
+#: languages/broken-link-checker-seo.php:18
+msgid "%1$d day"
+msgid_plural "%1$d days"
+msgstr[0] "%1$d día"
+msgstr[1] "%1$d días"
+
+#. Translators: 1 - An amount of hours.
+#: languages/broken-link-checker-seo.php:24
+msgid "%1$d hour"
+msgid_plural "%1$d hours"
+msgstr[0] "%1$d hora"
+msgstr[1] "%1$d horas"
+
+#. Translators: 1 - An amount of minutes.
+#: languages/broken-link-checker-seo.php:28
+msgid "%1$d minute"
+msgid_plural "%1$d minutes"
+msgstr[0] "%1$d minuto"
+msgstr[1] "%1$d minutos"
+
+#. Translators: 1 - An amount of seconds.
+#: languages/broken-link-checker-seo.php:32
+msgid "%1$d second"
+msgid_plural "%1$d seconds"
+msgstr[0] "%1$d segundo"
+msgstr[1] "%1$d segundos"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/broken-link-checker-seo.php:36
+msgid "%1$s has an intuitive setup wizard to guide you through the setup process."
+msgstr "%1$s tiene un intuitivo asistente de configuración para guiarte a través del proceso de configuración."
+
+#. Translators: 1 - The plugin name ("All in One SEO"), 2 - Company name
+#. ("Awesome Motive").
+#: languages/broken-link-checker-seo.php:44
+msgid "%1$s is brought to you by %2$s, the same team that’s behind the largest WordPress resource site, WPBeginner, the most popular lead-generation software, OptinMonster, the best WordPress analytics plugin, MonsterInsights and many more."
+msgstr "%1$s se lo ofrece %2$s, el mismo equipo que está detrás del sitio de recursos de WordPress más grande, WPBeginner, el software de generación de oportunidades de venta más popular, OptinMonster, el mejor plugin de análisis de WordPress, MonsterInsights y muchos más."
+
+#: languages/broken-link-checker-seo.php:61
+msgid "Activate"
+msgstr "Activar"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/broken-link-checker-seo.php:66
+msgid "Activate %1$s"
+msgstr "Activar %1$s"
+
+#: languages/broken-link-checker-seo.php:81
+msgid "Advanced SEO Modules"
+msgstr "Módulos SEO avanzados"
+
+#: languages/broken-link-checker-seo.php:84
+msgid "Advanced Settings"
+msgstr "Ajustes avanzados"
+
+#: languages/broken-link-checker-seo.php:92
+msgid "An unknown error occurred, please try again later."
+msgstr "Ha ocurrido un error desconocido. Por favor, vuelve a intentarlo más tarde."
+
+#: languages/broken-link-checker-seo.php:97
+msgid "Anchor"
+msgstr "Ancla"
+
+#: languages/broken-link-checker-seo.php:100
+msgid "And More..."
+msgstr "Y más..."
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/broken-link-checker-seo.php:112
+msgid "Are you sure you want to %1$s these URLs?"
+msgstr "¿Estás seguro de que quieres %1$s estas URL?"
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/broken-link-checker-seo.php:124
+msgid "Are you sure you want to %1$s this URL?"
+msgstr "¿Estás seguro de que quieres %1$s esta URL?"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/broken-link-checker-seo.php:136
+msgid "Before you can start using %1$s, you need to connect the plugin to your account."
+msgstr "Antes de empezar a utilizar %1$s tienes que conectar el plugin a tu cuenta."
+
+#. Translators: 1 - "AIOSEO".
+#: languages/broken-link-checker-seo.php:152
+msgid "Built by the team behind %1$s."
+msgstr "Construido por el equipo detrás de %1$s."
+
+#: languages/broken-link-checker-seo.php:155
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/broken-link-checker-seo.php:162
+msgid "Check this if you would like to remove ALL %1$s data upon plugin deletion. All data will be unrecoverable."
+msgstr "Marca esta casilla si quieres eliminar TODOS los datos de %1$s al borrar el plugin. Todos los datos serán irrecuperables."
+
+#: languages/broken-link-checker-seo.php:169
+msgid "Congratulations, your site is now connected!"
+msgstr "Enhorabuena, ¡tu sitio ya está conectado!"
+
+#: languages/broken-link-checker-seo.php:172
+msgid "Connect"
+msgstr "Conectar"
+
+#: languages/broken-link-checker-seo.php:175
+msgid "Connect to an Existing Account"
+msgstr "Conectarse a una cuenta existente"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/broken-link-checker-seo.php:184
+msgid "Connect Your Site with %1$s"
+msgstr "Conecta tu web con %1$s"
+
+#: languages/broken-link-checker-seo.php:187
+msgid "Connect Your Site with Broken Link Checker"
+msgstr "Conecta tu sitio con Broken Link Checker"
+
+#: languages/broken-link-checker-seo.php:190
+msgid "Could not connect site to Broken Link Checker. Please try again later."
+msgstr "No se ha podido conectar el sitio con Broken Link Checker. Vuelve a intentarlo más tarde."
+
+#: languages/broken-link-checker-seo.php:193
+msgid "Create a Free Account"
+msgstr "Crear una cuenta gratuita"
+
+#: languages/broken-link-checker-seo.php:196
+msgid "Deactivated"
+msgstr "Desactivado"
+
+#: languages/broken-link-checker-seo.php:209
+msgid "Depending on the number of posts being scanned, this process can take some time. You can safely leave this page and check back later."
+msgstr "Dependiendo del número de publicaciones que se analicen, este proceso puede llevar algún tiempo. Puedes abandonar esta página y volver a visitarla más tarde."
+
+#: languages/broken-link-checker-seo.php:212
+msgid "Disabled"
+msgstr "Desactivado"
+
+#: languages/broken-link-checker-seo.php:215
+msgid "Disconnect"
+msgstr "Desconectar"
+
+#: languages/broken-link-checker-seo.php:221
+msgid "dismiss"
+msgstr "descartar"
+
+#: languages/broken-link-checker-seo.php:226
+msgid "Dismiss"
+msgstr "Descartar"
+
+#: languages/broken-link-checker-seo.php:229
+msgid "Don't update the modified date for a page/post when a link is updated."
+msgstr "No actualizar la fecha de modificación de una página/entradas cuando se actualiza un enlace."
+
+#: languages/broken-link-checker-seo.php:251
+msgid "Edit Post"
+msgstr "Editar publicación"
+
+#: languages/broken-link-checker-seo.php:254
+msgid "Edit URL"
+msgstr "Editar URL"
+
+#: languages/broken-link-checker-seo.php:263
+msgid "Error"
+msgstr "Error"
+
+#: languages/broken-link-checker-seo.php:269
+msgid "Exclude Posts"
+msgstr "Excluir publicaciones"
+
+#: languages/broken-link-checker-seo.php:278
+msgid "Final URL"
+msgstr "URL final"
+
+#: languages/broken-link-checker-seo.php:281
+msgid "Follow on Twitter"
+msgstr "Seguir en Twitter"
+
+#: languages/broken-link-checker-seo.php:284
+msgid "Follow on YouTube"
+msgstr "Seguir en YouTube"
+
+#: languages/broken-link-checker-seo.php:297
+msgid "General Settings"
+msgstr "Ajustes generales"
+
+#: languages/broken-link-checker-seo.php:303
+msgid "Go Back"
+msgstr "Volver atrás"
+
+#: languages/broken-link-checker-seo.php:307
+msgid "Go to Settings"
+msgstr "Ir a ajustes"
+
+#: languages/broken-link-checker-seo.php:312
+msgid "Go to the Broken Links Report"
+msgstr "Ir al informe de enlaces rotos"
+
+#: languages/broken-link-checker-seo.php:321
+msgid "Here's what to do next:"
+msgstr "Esto es lo que puedes hacer a continuación:"
+
+#: languages/broken-link-checker-seo.php:328
+msgid "Hide"
+msgstr "Ocultar"
+
+#: languages/broken-link-checker-seo.php:337
+msgid "HTTP Status Code"
+msgstr "Código de estado HTTP"
+
+#: languages/broken-link-checker-seo.php:343
+msgid "Include"
+msgstr "Incluir"
+
+#: languages/broken-link-checker-seo.php:349
+msgid "Include All Post Types"
+msgstr "Incluir todos los tipos de contenido"
+
+#: languages/broken-link-checker-seo.php:358
+msgid "Internal Link Assistant"
+msgstr "Asistente de enlaces internos"
+
+#. Translators: 1 - "AIOSEO".
+#: languages/broken-link-checker-seo.php:362
+msgid "Join 3,000,000+ Professionals who use %1$s to Improve Their Website Search Rankings."
+msgstr "Únete a los más de 3.000.000 de profesionales que utilizan %1$s para mejorar la posición de su web en las búsquedas."
+
+#: languages/broken-link-checker-seo.php:365
+msgid "Join on Facebook"
+msgstr "Únete en Facebook"
+
+#: languages/broken-link-checker-seo.php:368
+msgid "Join our Community"
+msgstr "Únete a nuestra comunidad"
+
+#: languages/broken-link-checker-seo.php:380
+msgid "Let's Get Started"
+msgstr "Empecemos"
+
+#: languages/broken-link-checker-seo.php:383
+msgid "Limit Modified Date"
+msgstr "Límitar fecha de modificación"
+
+#: languages/broken-link-checker-seo.php:386
+msgid "Link Last Checked"
+msgstr "Enlace comprobado por última vez"
+
+#: languages/broken-link-checker-seo.php:392
+msgid "Link Text"
+msgstr "Texto del enlace"
+
+#: languages/broken-link-checker-seo.php:395
+msgid "Link Tweaks"
+msgstr "Ajustes de enlaces"
+
+#: languages/broken-link-checker-seo.php:404
+msgid "Manage"
+msgstr "Gestionar"
+
+#: languages/broken-link-checker-seo.php:407
+msgid "N/A"
+msgstr "N/D"
+
+#: languages/broken-link-checker-seo.php:410
+msgid "No"
+msgstr "No"
+
+#: languages/broken-link-checker-seo.php:424
+msgid "No, I changed my mind"
+msgstr "No, he cambiado de opinión"
+
+#: languages/broken-link-checker-seo.php:430
+msgid "Not Installed"
+msgstr "No instalado"
+
+#: languages/broken-link-checker-seo.php:436
+msgid "Note: These settings only apply to the content of posts; not comments or custom fields."
+msgstr "Nota: Estos ajustes sólo se aplican al contenido de las publicaciones; no a los comentarios ni a los campos personalizados."
+
+#: languages/broken-link-checker-seo.php:439
+msgid "Off"
+msgstr "Desactivado"
+
+#: languages/broken-link-checker-seo.php:445
+msgid "On"
+msgstr "Activo"
+
+#: languages/broken-link-checker-seo.php:448
+msgid "On-Page SEO Analysis"
+msgstr "Análisis SEO on-page"
+
+#: languages/broken-link-checker-seo.php:451
+msgid "OR"
+msgstr "O"
+
+#: languages/broken-link-checker-seo.php:454
+msgid "Our goal is to take the pain out of optimizing your website for search engines."
+msgstr "Nuestro objetivo es quitar la molestia de la optimización de tu web para los motores de búsqueda."
+
+#: languages/broken-link-checker-seo.php:457
+msgid "Over the years, we found that most other WordPress SEO plugins were bloated, buggy, slow, and very hard to use. So we designed our plugin as an easy and powerful tool."
+msgstr "A lo largo de los años hemos descubierto que la mayoría del resto de plugins SEO para WordPress estaban inflados, tenían fallos, eran lentos y difíciles de utilizar. Así que diseñamos nuestro plugin como una herramienta sencilla y potente."
+
+#: languages/broken-link-checker-seo.php:467
+msgid "Post Types"
+msgstr "Tipos de contenido"
+
+#: languages/broken-link-checker-seo.php:476
+msgid "Recheck"
+msgstr "Volver a comprobar"
+
+#: languages/broken-link-checker-seo.php:479
+msgid "Redirect Count"
+msgstr "Recuento de redirecciones"
+
+#: languages/broken-link-checker-seo.php:494
+msgid "Response Headers"
+msgstr "Encabezados de respuesta"
+
+#: languages/broken-link-checker-seo.php:497
+msgid "Response Time"
+msgstr "Tiempo de respuesta"
+
+#: languages/broken-link-checker-seo.php:500
+msgid "Rich Snippets Schema"
+msgstr "Schema de fragmentos enriquecidos"
+
+#: languages/broken-link-checker-seo.php:503
+msgid "Save and Continue"
+msgstr "Guardar y continuar"
+
+#: languages/broken-link-checker-seo.php:507
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+#: languages/broken-link-checker-seo.php:510
+msgid "Scanning for links..."
+msgstr "Buscando enlaces..."
+
+#: languages/broken-link-checker-seo.php:516
+msgid "seconds"
+msgstr "segundos"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/broken-link-checker-seo.php:520
+msgid "Select which Post Statuses you want to enable %1$s for."
+msgstr "Selecciona para qué estados de publicación quieres activar %1$s ."
+
+#: languages/broken-link-checker-seo.php:527
+msgid "SEO Optimizer"
+msgstr "Optimizador para SEO"
+
+#: languages/broken-link-checker-seo.php:533
+msgid "Settings"
+msgstr "Ajustes"
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/broken-link-checker-seo.php:537
+msgid "Setup %1$s"
+msgstr "Configurar %1$s"
+
+#: languages/broken-link-checker-seo.php:540
+msgid "Show"
+msgstr "Mostrar"
+
+#: languages/broken-link-checker-seo.php:552
+msgid "Status"
+msgstr "Estado"
+
+#: languages/broken-link-checker-seo.php:555
+msgid "Status Details"
+msgstr "Detalles del estado"
+
+#: languages/broken-link-checker-seo.php:558
+msgid "Status:"
+msgstr "Estado:"
+
+#: languages/broken-link-checker-seo.php:561
+msgid "Stop search engines from following broken links"
+msgstr "Evita que los motores de búsqueda sigan enlaces rotos"
+
+#: languages/broken-link-checker-seo.php:564
+msgid "Success"
+msgstr "Correcto"
+
+#: languages/broken-link-checker-seo.php:582
+msgid "The ExactMetrics Google Analytics for WordPress plugin helps you properly setup all the powerful Google Analytics tracking features without writing any code or hiring a developer."
+msgstr "El plugin ExactMetrics Google Analytics para WordPress te ayuda a configurar correctamente todas las potentes características de seguimiento de Google Analytics sin escribir código o contratar un desarrollador."
+
+#: languages/broken-link-checker-seo.php:591
+msgid "The license key provided is disabled. Please use a different key."
+msgstr "La clave de licencia proporcionada está desactivada. Por favor, utiliza una clave diferente."
+
+#: languages/broken-link-checker-seo.php:594
+msgid "The license key provided is expired. Please renew your license or use a different key."
+msgstr "La clave de licencia proporcionada ha caducado. Renueva tu licencia o utiliza una clave diferente."
+
+#: languages/broken-link-checker-seo.php:597
+msgid "The license key provided is invalid. Please use a different key."
+msgstr "La clave de licencia proporcionada no es válida. Por favor, utiliza una clave diferente."
+
+#: languages/broken-link-checker-seo.php:619
+msgid "There was an error connecting to the licensing API. Please try again later."
+msgstr "Hubo un error al conectarse a la API de licencias. Por favor, inténtalo de nuevo más tarde."
+
+#: languages/broken-link-checker-seo.php:627
+msgid "This action cannot be undone."
+msgstr "Esta acción no se puede deshacer."
+
+#: languages/broken-link-checker-seo.php:633
+msgid "This license has reached the maximum number of activations. Please deactivate it from another site or purchase a new license."
+msgstr "Esta licencia ha alcanzado el número máximo de activaciones. Por favor, desactívala desde otro sitio o adquiere una nueva licencia."
+
+#: languages/broken-link-checker-seo.php:644
+msgid "This link is broken!"
+msgstr "¡Este enlace está roto!"
+
+#: languages/broken-link-checker-seo.php:647
+msgid "This link is working perfectly!"
+msgstr "¡Este enlace funciona perfectamente!"
+
+#: languages/broken-link-checker-seo.php:650
+msgid "This link is working with a redirect."
+msgstr "Este enlace funciona con una redirección."
+
+#: languages/broken-link-checker-seo.php:653
+msgid "This link still needs to be checked."
+msgstr "Todavía hay que comprobar este enlace."
+
+#: languages/broken-link-checker-seo.php:663
+msgid "Title"
+msgstr "Título"
+
+#: languages/broken-link-checker-seo.php:666
+msgid "To unlock a higher quota, consider"
+msgstr "Para desbloquear una cuota más alta, considera"
+
+#. Translators: 1 - "upgrading to Pro".
+#: languages/broken-link-checker-seo.php:671
+msgid "To unlock a higher quota, consider %1$s."
+msgstr "Para desbloquear una cuota más alta, considera %1$s."
+
+#: languages/broken-link-checker-seo.php:689
+msgid "undismiss"
+msgstr "des-desestimar"
+
+#: languages/broken-link-checker-seo.php:693
+msgid "Undismiss"
+msgstr "Des-desestimar"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/broken-link-checker-seo.php:697
+msgid "Uninstall %1$s"
+msgstr "Desinstalar %1$s"
+
+#: languages/broken-link-checker-seo.php:707
+msgid "unlink"
+msgstr "desvincular"
+
+#: languages/broken-link-checker-seo.php:713
+msgid "Unlink"
+msgstr "Desvincular"
+
+#: languages/broken-link-checker-seo.php:722
+msgid "Update"
+msgstr "Actualizar"
+
+#: languages/broken-link-checker-seo.php:732
+msgid "Upgrade Your Broken Link Checker License"
+msgstr "Actualiza tu licencia de Broken Link Checker"
+
+#: languages/broken-link-checker-seo.php:735
+msgid "upgrading to a higher plan"
+msgstr "pasar a un plan superior"
+
+#: languages/broken-link-checker-seo.php:743
+msgid "URL"
+msgstr "URL"
+
+#: languages/broken-link-checker-seo.php:758
+msgid "View Post"
+msgstr "Ver publicación"
+
+#: languages/broken-link-checker-seo.php:761
+msgid "Welcome"
+msgstr "Bienvenido"
+
+#. Translators: 1 - The plugin name ("All in One SEO"), 2 - The plugin name
+#. ("All in One SEO").
+#: languages/broken-link-checker-seo.php:765
+msgid "Welcome to %1$s"
+msgstr "Bienvenido a %1$s"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/broken-link-checker-seo.php:769
+msgid "Welcome to the %1$s Setup Wizard!"
+msgstr "¡Bienvenido al asistente de configuración de %1$s!"
+
+#: languages/broken-link-checker-seo.php:772
+msgid "Yes"
+msgstr "Sí"
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/broken-link-checker-seo.php:783
+msgid "Yes, I want to %1$s these URLs"
+msgstr "Sí, quiero %1$s estas URLs"
+
+#. Translators: 1 -An action verb ("delete", "dismiss", "recheck", etc.).
+#: languages/broken-link-checker-seo.php:795
+msgid "Yes, I want to %1$s this URL"
+msgstr "Sí, quiero %1$s esta URL"
+
+#: languages/broken-link-checker-seo.php:822
+msgid "Your account is connected!"
+msgstr "¡Tu cuenta está conectada!"
+
+#: languages/broken-link-checker-seo.php:829
+msgid "Yup, we know a thing or two about building awesome products that customers love."
+msgstr "Sí, sabemos un par de cosas sobre la creación de productos increíbles que los clientes adoran."
+
+#: languages/broken-link-checker-seo.php:178
+msgid "Connect with your visitors after they leave your website with the leading web push notification software. Over 10,000+ businesses worldwide use PushEngage to send 15 billion notifications each month."
+msgstr "Conecta con tus visitantes después de que abandonen tu web con el software líder de avisos web inmediatos. Más de 10.000 empresas de todo el mundo usan PushEngage para enviar 15.000 millones de avisos cada mes."
+
+#. Translators: This is an action link users can click to open a feature
+#. request.
+#: app/Admin/Admin.php:453
+msgid "Suggest a Feature"
+msgstr "Sugiere una característica"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: app/Admin/Notices/Review.php:81 languages/broken-link-checker-seo.php:325
+msgid "Hey, we noticed you have been using %1$s for some time - that’s awesome! Could you please do us a BIG favor and give it a 5-star rating on WordPress to help us spread the word and boost our motivation?"
+msgstr "¡Hola! Hemos visto que has estado usando %1$s durante algún tiempo. ¡Eso es fantástico! Por favor, ¿podrías hacernos un GRAN favor y darle una valoración de 5 estrellas en WordPress para ayudarnos a hacer correr la voz y aumentar nuestra motivación?"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: app/Admin/Notices/Review.php:86 languages/broken-link-checker-seo.php:442
+msgid "Ok, you deserve it"
+msgstr "Vale, te lo mereces"
+
+#: app/Admin/Notices/Review.php:87 languages/broken-link-checker-seo.php:427
+msgid "Nope, maybe later"
+msgstr "No, quizás más tarde"
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. plugin short name ("AIOSEO"), 4 - Opening HTML link tag, 5 - Closing HTML
+#. link tag.
+#: app/init/notices.php:91
+msgid "Your site is running an %1$soutdated version%2$s of PHP that is no longer supported and may cause issues with %3$s. Please contact your web hosting provider to update your PHP version or switch to a %4$srecommended WordPress hosting company%5$s."
+msgstr "Tu sitio ejecuta una versión %1$sdesactualizada%2$s de PHP que ya no es compatible y puede causar problemas con %3$s. Ponte en contacto con tu proveedor de alojamiento web para actualizar su versión de PHP o cambia a una %4$sempresa de alojamiento de WordPress recomendada por%5$s."
+
+#. Translators: 1 - Opening HTML bold tag, 2 - Closing HTML bold tag, 3 - The
+#. PHP version, 4 - The current year, 5 - The short plugin name ("AIOSEO"), 6 -
+#. Opening HTML link tag, 7 - Closing HTML link tag.
+#: app/init/notices.php:114
+msgid "%1$sNote:%2$s Support for PHP %3$s will be discontinued in %4$s. After this, if no further action is taken, %5$s functionality will be disabled. %6$sRead more for additional information.%7$s"
+msgstr "%1$sNota:%2$s PHP %3$s dejará de recibir soporte en %4$s. Después de esto, si no se toman medidas, la funcionalidad de %5$s se desactivará. %6$sLee más para obtener información adicional.%7$s"
+
+#. Translators: 1 - The plugin name ("Broken Link Checker").
+#: languages/broken-link-checker-seo.php:40
+msgid "%1$s indexes all links on your site in order to detect broken and redirected links. Before we can start indexing, you first need to connect your account. It only takes a few minutes!"
+msgstr "%1$s indexa todos los enlaces de tu sitio para detectar los enlaces rotos y redireccionados. Antes de que podamos empezar a indexar, primero tienes que conectar tu cuenta. Solo te llevará unos minutos."
+
+#. Translators: 1 - A plugin name (e.g. "MonsterInsights", "Broken Link
+#. Checker", etc.).
+#: languages/broken-link-checker-seo.php:48
+msgid "%1$s is the perfect WordPress SEO plugin for YOU. Here’s why over 3,000,000+ smart business owners, marketers, and web developers love %2$s plugin for WordPress, and you will too!"
+msgstr "%1$s es el plugin SEO para WordPress perfecto para TI. A continuación te explicamos por qué más de 3.000.000 de propietarios de negocios, vendedores y desarrolladores web inteligentes adoran el plugin %2$s para WordPress, ¡y tú también lo harás!"
+
+#: languages/broken-link-checker-seo.php:54
+msgid "A simple & powerful event calendar plugin for WordPress that comes with all the event management features including payments, scheduling, timezones, ticketing, recurring events, and more."
+msgstr "Un sencillo y potente plugin de calendario de eventos para WordPress que trae todas las características para gestión de eventos, incluidos pagos, programación, zonas horarias, tiques, eventos periódicos y más."
+
+#: languages/broken-link-checker-seo.php:69
+msgid "Activated"
+msgstr "Activado"
+
+#. Translators: 1 - The plugin short name ("AIOSEO").
+#: languages/broken-link-checker-seo.php:104
+msgid "Are you enjoying %1$s?"
+msgstr "¿Estás disfrutando %1$s?"
+
+#: languages/broken-link-checker-seo.php:158
+msgid "Check"
+msgstr "Cheque"
+
+#: languages/broken-link-checker-seo.php:257
+msgid "Enabled"
+msgstr "Activado"
+
+#: languages/broken-link-checker-seo.php:300
+msgid "Give feedback"
+msgstr "Da tu opinión"
+
+#: languages/broken-link-checker-seo.php:346
+msgid "Include All Post Statuses"
+msgstr "Incluir todos los estados de entradas"
+
+#: languages/broken-link-checker-seo.php:371
+msgid "Launch Setup Wizard"
+msgstr "Lanzar asistente de configuración"
+
+#: languages/broken-link-checker-seo.php:377
+msgid "Learn More"
+msgstr "Aprender más"
+
+#: languages/broken-link-checker-seo.php:416
+msgid "No thanks"
+msgstr "No, gracias"
+
+#: languages/broken-link-checker-seo.php:433
+msgid "Not Really..."
+msgstr "En realidad no..."
+
+#: languages/broken-link-checker-seo.php:460
+msgid "Post Statuses"
+msgstr "Estados de entrada"
+
+#: languages/broken-link-checker-seo.php:464
+msgid "Post Title"
+msgstr "Título de la entrada"
+
+#: languages/broken-link-checker-seo.php:473
+msgid "Posts are being scanned for links"
+msgstr "Se están explorando entradas en busca de enlaces"
+
+#: languages/broken-link-checker-seo.php:491
+msgid "Remove"
+msgstr "Eliminar"
+
+#: languages/broken-link-checker-seo.php:546
+msgid "Skip this Step"
+msgstr "Omitir este paso"
+
+#: languages/broken-link-checker-seo.php:570
+msgid "The #1 affiliate management plugin for WordPress. Easily create an affiliate program for your eCommerce store or membership site within minutes and start growing your sales with the power of referral marketing."
+msgstr "El plugin de gestión de afiliados nº 1 para WordPress. Crea fácilmente un programa de afiliados para tu tienda eCommerce o sitio de membresía en minutos, y empieza a aumentar tus ventas con el poder del marketing de referidos."
+
+#: languages/broken-link-checker-seo.php:573
+msgid "The #1 Stripe payments plugin for WordPress. Start accepting one-time and recurring payments on your WordPress site without setting up a shopping cart. No code required."
+msgstr "El plugin de pagos con Stripe nº 1 para WordPress. Empieza a aceptar pagos de una vez o periódicos en tu sitio WordPress sin tener que configurar un carrito de compra. No requiere programación."
+
+#: languages/broken-link-checker-seo.php:579
+msgid "The best WordPress eCommerce plugin for selling digital downloads. Start selling eBooks, software, music, digital art, and more within minutes. Accept payments, manage subscriptions, advanced access control, and more."
+msgstr "El mejor plugin de comercio electrónico para WordPress para vender descargas digitales. Empieza a vender libros electrónicos, software, música, arte digital y más en minutos. Acepta pagos, gestiona suscripciones, control de acceso avanzado y más."
+
+#: languages/broken-link-checker-seo.php:613
+msgid "The most advanced WordPress search plugin. Customize your WordPress search algorithm, reorder search results, track search metrics, and everything you need to leverage search to grow your business."
+msgstr "El plugin de búsquedas para WordPress más avanzado. Personaliza el algoritmo de búsqueda de WordPress, reordena los resultados de búsqueda, haz seguimiento de métricas de búsqueda y todo lo que necesitas para aprovechar las búsquedas para hacer crecer tu negocio."
+
+#: languages/broken-link-checker-seo.php:616
+msgid "The original WordPress SEO plugin. Improve your WordPress SEO rankings and traffic with our comprehensive SEO tools and smart SEO optimizations!"
+msgstr "El plugin de SEO original para WordPress. ¡Mejora el posicionamiento SEO  y el tráfico de tu WordPress con nuestras  completas herramientas SEO y nuestras optimizaciones inteligentes para SEO!"
+
+#: languages/broken-link-checker-seo.php:680
+msgid "Turn your website visitors into brand ambassadors! Easily grow your email list, website traffic, and social media followers with the most powerful giveaways & contests plugin for WordPress."
+msgstr "¡Convierte a tus visitantes en embajadores de tu marca! Haz crecer fácilmente tu lista de correo electrónico, el tráfico de la web y los seguidores de medios sociales con el plugin más potente de regalos y concursos para WordPress."
+
+#: app/Admin/Admin.php:291
+msgid "Upgrade to Pro"
+msgstr "Actualiza a Pro"
+
+#: languages/broken-link-checker-seo.php:738
+msgid "upgrading to Pro"
+msgstr "actualización a Pro"
+
+#: languages/broken-link-checker-seo.php:775
+msgid "Yes, I love it!"
+msgstr "Sí, ¡me encanta!"
+
+#: app/Utils/Helpers.php:148
+msgid "(no title)"
+msgstr "(sin título)"
